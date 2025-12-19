@@ -1,0 +1,275 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+
+}
+body{
+        overflow-x: hidden;
+
+}
+html {
+    scroll-behavior: smooth;
+}
+
+.header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 64px;
+    background: linear-gradient(135deg,
+            rgba(255, 255, 255, 0.92),
+            rgba(245, 245, 245, 0.78));
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+
+    border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+
+    box-shadow:
+        0 6px 24px rgba(0, 0, 0, 0.06),
+        inset 0 -1px 0 rgba(255, 255, 255, 0.5);
+
+
+}
+
+
+.navbar a {
+    text-align: center;
+    text-decoration: none;
+    color: black;
+    padding: 14px 16px;
+}
+
+.home-section {
+    padding: 200px;
+
+}
+
+.home-section button {
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+    color: black;
+    background: transparent;
+}
+
+.home-section button a {
+    text-decoration: none;
+    color: black;
+}
+
+
+.shop-section {
+    display: flex;
+    margin: 20px;
+
+}
+
+.shopping-category {
+    border: 1px solid rgb(195, 182, 182);
+    border-radius: 20px;
+    width: 200px;
+    display: flex;
+    margin: auto;
+    height: 230px;
+    padding: 40px;
+}
+
+
+
+.shopping-category button {
+    background: transparent;
+    border-radius: 10px;
+    padding: 5px;
+
+}
+
+.shopping-category {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.shopping-category img {
+    width: 150px;
+    height: 150px;
+
+}
+
+.product-detail {
+    display: none;
+    transition: opacity 0.4s ease;
+
+}
+
+.product-detail.active {
+    display: flex;
+    flex-direction: row;
+    border-radius: 10px;
+    margin-left: 300px;
+    width: 900px;
+    padding-left: 10px;
+    justify-content: center;
+    gap: 100px;
+
+}
+
+.product-detail img {
+    width: 400px;
+    height: 400px;
+}
+
+.bottom {
+    display: flex;
+
+}
+
+.left-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 50px;
+}
+
+.bottom img {
+    width: 80px;
+    height: 80px;
+    margin: 20px;
+}
+
+.right {
+    margin: 20px;
+
+}
+
+.right big {
+    text-align: center;
+    align-items: center;
+    font-size: 30px;
+
+}
+
+.right span {
+    color: grey;
+
+}
+
+.cost-dis {
+    display: flex;
+    flex-direction: row;
+}
+
+.cost {
+    display: flex;
+    flex-direction: column;
+    gap: 10PX;
+}
+
+.main-img {
+    padding: 10px;
+}
+
+.main-img img {
+
+    width: 400px;
+    height: 400px;
+}
+
+.thumbs {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.thumbs-1 {
+    border: 1px solid black;
+    border-radius: 10px;
+    padding-left: 10px;
+    width: 80px;
+    height: 90px;
+
+}
+
+.thumbs img {
+    width: 40px;
+    height: 40px;
+    margin: 5px;
+}
+
+
+@media (max-width:768px) {
+    .home-section {
+        margin: 100px;
+        padding: 20px;
+        width: 200px;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .shop-section {
+        flex-direction: column;
+        width: 300px;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+
+    }
+
+    .shop-section img {
+        align-items: center;
+        justify-content: center;
+    }
+
+    .shopping-category {
+        flex-direction: column;
+
+    }
+
+    .product-detail.active {
+        flex-direction: column;
+        width: 100%;
+       align-items: center;
+        justify-content: center;
+           margin: 10px;
+        padding: 0;   
+    }
+
+
+    .left-container {
+        flex-direction: column;
+        margin: 0;
+    }
+
+    .product-detail img {
+       width: 250px;
+        align-items: center;
+      
+        height: auto;
+    }
+
+    .bottom img {
+width: 60px;
+height: 60px;
+    }
+    .thumbs-1 img{
+        margin: 5px;
+        width: 40px;
+        height: 40px;
+
+    }
+
+}
